@@ -27,6 +27,8 @@ class TestParsePrice(unittest.TestCase):
 
     # TODO TEST 1: nonnumeric price (e.g. "hello") must raise ValueError.
     # Use the other syntax: self.assertRaises(ValueError, parse_price, "hello")
+    def test_nonnumeric_input(self):
+        self.assertRaises(ValueError, parse_price, "hello")
 
 
 class TestSplitBill(unittest.TestCase):
